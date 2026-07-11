@@ -1,0 +1,34 @@
+[
+  {
+    "id": "fogo-brasa-classic",
+    "name": "Fogo & Brasa",
+    "description": "Blend de costela Angus 180g grelhado na brasa, queijo coalho tostado, maionese defumada de páprica, rúcula fresca e pão brioche selado na manteiga de garrafa.",
+    "price": 38.90,
+    "tags": ["Best seller", "Picante Leve"],
+    "image": "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "brasa-double",
+    "name": "Brasa Double",
+    "description": "Dois blends bovinos de 120g, queijo cheddar inglês derretido, cebola roxa caramelizada no chopp escuro, picles de pepino japonês artesanal e molho secreto F&B.",
+    "price": 44.90,
+    "tags": ["Novo", "Monstro"],
+    "image": "https://images.unsplash.com/photo-1586190848861-99aa4a171e90?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "smokehouse-chicken",
+    "name": "Smokehouse Crispy",
+    "description": "Sobrecoxa de frango marinada em buttermilk e fumaça líquida, empanada na panko ultra-crocante, queijo Monterey Jack, salada coleslaw cremosa e barbecue defumado.",
+    "price": 36.90,
+    "tags": ["Crocante", "Favorito"],
+    "image": "https://images.unsplash.com/photo-1625813506062-0aeb1d7a094b?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": "truffle-veggie",
+    "name": "Truffle Veggie",
+    "description": "Hambúrguer artesanal de cogumelos Portobello e grão-de-bico grelhado, queijo provolone vegano, maionese trufada da casa, rúcula baby e tomate confitado.",
+    "price": 39.90,
+    "tags": ["Vegano", "Leve"],
+    "image": "https://images.unsplash.com/photo-1585238342024-78d387f4a707?auto=format&fit=crop&w=800&q=80"
+  }
+]

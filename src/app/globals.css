@@ -1,0 +1,65 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: var(--font-outfit), system-ui, sans-serif;
+  
+  --color-brand-charcoal: #141210;
+  --color-brand-creme: #F4EDE4;
+  --color-brand-orange: #FF5A1F;
+}
+
+:root {
+  --background: #141210;
+  --foreground: #F4EDE4;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+}
+
+/* Scroll suave para links internos */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Animações e Transições Úteis */
+.text-stroke {
+  -webkit-text-stroke: 1px rgba(244, 237, 228, 0.2);
+  color: transparent;
+}
+.text-stroke-hover:hover {
+  -webkit-text-stroke: 1px #FF5A1F;
+}
+
+/* Efeito de Faíscas de Fogo Flutuantes */
+@keyframes float-spark {
+  0% {
+    transform: translateY(105vh) translateX(0) scale(0.5);
+    opacity: 0;
+  }
+  10% {
+    opacity: 0.6;
+  }
+  50% {
+    transform: translateY(50vh) translateX(-30px) scale(1);
+    opacity: 0.8;
+  }
+  100% {
+    transform: translateY(-5vh) translateX(30px) scale(0);
+    opacity: 0;
+  }
+}
+
+.fire-spark {
+  position: fixed;
+  width: 6px;
+  height: 6px;
+  background-color: #FF5A1F;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #FF5A1F, 0 0 20px #FF5A1F;
+  pointer-events: none;
+  z-index: 2;
+  animation: float-spark 12s infinite linear;
+}
