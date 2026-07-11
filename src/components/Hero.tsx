@@ -123,13 +123,6 @@ export default function Hero() {
         style={{ y: yBg, scale: scaleHero }}
         className="max-w-5xl px-6 text-center flex flex-col items-center relative z-30 animate-[fadeIn_1s_ease-out]"
       >
-        {/* Badge */}
-        <div className="hero-fade-in inline-flex items-center gap-2 bg-[#FF5A1F]/10 border border-[#FF5A1F]/30 px-4 py-1.5 rounded-full mb-6">
-          <span className="w-1.5 h-1.5 bg-[#FF5A1F] rounded-full animate-ping" />
-          <span className="text-[#FF5A1F] text-xs font-semibold uppercase tracking-wider">
-            Sabor de Verdade
-          </span>
-        </div>
 
         {/* Title */}
         <h1 className="text-5xl md:text-8xl font-black text-[#F4EDE4] uppercase tracking-tighter leading-none mb-6">

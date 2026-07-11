@@ -66,15 +66,6 @@ export default function Navbar() {
         </a>
       </div>
 
-      {/* Horário & Status */}
-      <div className="flex items-center gap-3 bg-[#F4EDE4]/5 border border-[#F4EDE4]/10 px-4 py-2 rounded-full">
-        <span className={`w-2.5 h-2.5 rounded-full ${isOpen ? 'bg-green-500' : 'bg-red-500'} animate-pulse`} />
-        <span className="text-[#F4EDE4] text-xs font-semibold uppercase tracking-wider">
-          {isOpen ? 'Aberto Agora' : 'Fechado'}
-        </span>
-        <span className="text-[#F4EDE4]/40 text-xs">|</span>
-        <span className="text-[#F4EDE4]/80 text-xs font-mono">{time || '00:00:00'}</span>
-      </div>
     </nav>
   );
 }

@@ -28,10 +28,10 @@ export default function BurgerAssembly() {
       const tl = gsap.timeline({
         scrollTrigger: {
           trigger: '#assembly-section',
-          start: 'top top',
-          end: '+=200%', // Rola o equivalente a 200% da viewport para dar espaço à animação
+          start: isMobile ? 'top 80%' : 'top top',
+          end: isMobile ? 'bottom 20%' : '+=200%', // Rola o equivalente a 200% da viewport para dar espaço à animação
           scrub: 1, // Suaviza a animação
-          pin: true, // Fixa a seção durante a animação
+          pin: !isMobile, // Fixa a seção durante a animação apenas no desktop
           anticipatePin: 1,
         }
       });
@@ -111,14 +111,14 @@ export default function BurgerAssembly() {
       <img 
         src="/images/burger/molho-1.png" 
         alt="Molho Respingo" 
-        className="sauce-layer sauce-left absolute left-1/2 top-1/2 w-24 h-24 object-contain z-15"
+        className="sauce-layer sauce-left absolute left-1/2 top-1/2 w-24 h-24 object-contain z-[15]"
       />
 
       {/* 2. Molho Respingo Direito */}
       <img 
         src="/images/burger/molho-2.png" 
         alt="Molho Respingo" 
-        className="sauce-layer sauce-right absolute left-1/2 top-1/2 w-24 h-24 object-contain z-15"
+        className="sauce-layer sauce-right absolute left-1/2 top-1/2 w-24 h-24 object-contain z-[15]"
       />
 
       {/* Camadas do Hambúrguer na ordem de empilhamento absoluto */}
@@ -133,7 +133,7 @@ export default function BurgerAssembly() {
       <img 
         src="/images/burger/carne-1.png" 
         alt="Carne Angus" 
-        className="burger-layer absolute left-1/2 top-1/2 w-[240px] md:w-[350px] object-contain z-35"
+        className="burger-layer absolute left-1/2 top-1/2 w-[240px] md:w-[350px] object-contain z-[35]"
       />
 
       {/* 3. Queijo */}
@@ -147,7 +147,7 @@ export default function BurgerAssembly() {
       <img 
         src="/images/burger/alface.png" 
         alt="Alface Fresca" 
-        className="burger-layer absolute left-1/2 top-1/2 w-[240px] md:w-[350px] object-contain z-25"
+        className="burger-layer absolute left-1/2 top-1/2 w-[240px] md:w-[350px] object-contain z-[25]"
       />
 
       {/* 5. Tomate */}
@@ -161,14 +161,14 @@ export default function BurgerAssembly() {
       <img 
         src="/images/burger/picles.png" 
         alt="Picles Artesanal" 
-        className="burger-layer absolute left-1/2 top-1/2 w-[220px] md:w-[320px] object-contain z-18"
+        className="burger-layer absolute left-1/2 top-1/2 w-[220px] md:w-[320px] object-contain z-[18]"
       />
 
       {/* 7. Carne 2 */}
       <img 
         src="/images/burger/carne-2.png" 
         alt="Carne Angus" 
-        className="burger-layer absolute left-1/2 top-1/2 w-[240px] md:w-[350px] object-contain z-15"
+        className="burger-layer absolute left-1/2 top-1/2 w-[240px] md:w-[350px] object-contain z-[15]"
       />
 
       {/* 8. Pão de Baixo (base) */}
